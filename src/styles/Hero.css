@@ -1,0 +1,152 @@
+.hero {
+  background: linear-gradient(135deg, #0a4d68 0%, #1a5f7a 100%);
+  min-height: 100vh;  /* Full viewport height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 6rem 2rem 2rem;  /* Extra top padding for navbar */
+  position: relative;
+  overflow: hidden;
+}
+
+
+/* Background image removed from CSS - will add via inline styles */
+/* .hero-background ko comment out kar do */
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(10, 77, 104, 0.3),
+    rgba(10, 77, 104, 0.6)
+  );
+  z-index: 1;
+}
+
+.hero-content {
+  max-width: 900px;
+  z-index: 2;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.hero p {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+  opacity: 0.95;
+}
+
+.hero-btn {
+  background: var(--primary-blue);
+  color: white;
+  padding: 1rem 2.5rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s;
+  box-shadow: 0 4px 15px rgba(68, 107, 140, 0.4);
+}
+
+.hero-btn:hover {
+  background: var(--dark-blue);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(68, 107, 140, 0.6);
+}
+
+.hero-categories {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 2rem;
+  border-radius: 15px;
+  max-width: 1200px;
+  margin-top: 0;
+  margin-bottom: -100px;  /* ✅ More overlap */
+  z-index: 3;
+  position: relative;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+}
+
+
+.category-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 1rem;
+  border-radius: 10px;
+  transition: all 0.3s;
+  cursor: pointer;
+  min-width: 140px;
+}
+
+.category-item:hover {
+  background: var(--bg-light);
+  transform: translateY(-5px);
+}
+
+.category-icon {
+  width: 50px;
+  height: 50px;
+  background: var(--primary-blue);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.category-icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.category-item h3 {
+  color: var(--dark-blue);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .hero-categories {
+    gap: 1rem;
+    padding: 1.5rem;
+  }
+
+  .category-item {
+    min-width: 100px;
+  }
+}
